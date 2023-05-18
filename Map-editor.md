@@ -1,0 +1,1 @@
+In this section we are collecting an info on the map editor of the game
