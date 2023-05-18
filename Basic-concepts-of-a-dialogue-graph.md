@@ -18,4 +18,8 @@ If there are two entry points with a successful condition check, the first of th
 * An action link (with a square port shape)
 <img width="73" alt="изображение" src="https://github.com/madwareru/rl23/assets/29083023/162f7cf1-a1d2-45ce-a118-c7cc733109bd">
 
+4. The dialogue consists of prhases and transitions. Each phrase is a dialogue screen the player will see. The text is what NPC is saying on this screen. Transitions are the pipes leading to another screens with a help of flow links. The flow always goes from left to right (with one exception which will be covered next). Transitions are basically answers to NPC's prhases. The transition could be conditional, just like an entry point, so it will be visible only if condition is true. The transition could be linked to zero, one or multiple actions. Each action does some mutation in a game world, and then the player goes to a next phrase. The order of actions aren't guaranteed so you shouldn't make any sequential actions in one transition. If you need such a behaviour, it's better to implement a new action node for this with this exact behaviour you needed
+![изображение](https://github.com/madwareru/rl23/assets/29083023/f887a6c8-5006-43d0-a45d-ddb67263a0da)
+
+
 
