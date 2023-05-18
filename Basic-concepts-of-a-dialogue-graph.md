@@ -1,7 +1,7 @@
 ### Basic concepts of a dialogue graph
 
 1. Any dialogue graph should have at least one _**entry point**_ node, one _**phrase**_ node, one _**transition**_ node and one _**end dialogue**_ node
-<img width="699" alt="изображение" src="https://github.com/madwareru/rl23/assets/29083023/81baca2c-80f2-4c14-a7ec-33baddafa458">
+<img width="972" alt="изображение" src="https://github.com/madwareru/rl23/assets/29083023/47ad45d5-4321-44a5-a433-bd17c76a575a">
 
 ***
 
