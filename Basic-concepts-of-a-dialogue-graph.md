@@ -12,10 +12,10 @@ If there are two entry points with a successful condition check, the first of th
 * A data link (with a circle port shape)
 <img width="73" alt="изображение" src="https://github.com/madwareru/rl23/assets/29083023/0b7bf9da-f799-41ec-a940-877082ac31a5">
 
-* A phrase flow link
+* A phrase flow link (with a triangle port shape)
 <img width="125" alt="изображение" src="https://github.com/madwareru/rl23/assets/29083023/88475f92-631f-4f0c-9173-102114f4c7f0">
 
-* An action link
+* An action link (with a square port shape)
 <img width="73" alt="изображение" src="https://github.com/madwareru/rl23/assets/29083023/162f7cf1-a1d2-45ce-a118-c7cc733109bd">
 
 
