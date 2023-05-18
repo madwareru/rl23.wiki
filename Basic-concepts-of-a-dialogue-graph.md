@@ -8,7 +8,7 @@
 2. The _**entry point**_ serves a purpose of the passage from usual gameplay stage to the dialogue with NPC. 
 The dialogue could have as many of _**entry points**_ as you like, and what _**entry point**_ to choose is determined by the _**condition**_ input port. 
 If there are two _**entry points**_ with a successful _**condition**_ check, the first of them will be chosen, so it's better to avoid such situation by doing a wise choice of _**conditions**_
-<img width="859" alt="изображение" src="https://github.com/madwareru/rl23/assets/29083023/4c4387b9-19c1-411e-8875-50148c878195">
+<img width="1081" alt="изображение" src="https://github.com/madwareru/rl23/assets/29083023/cd7e5e63-8f8c-4074-bb71-f67f8c5de2f4">
 
 ***
 
