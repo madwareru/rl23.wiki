@@ -25,7 +25,8 @@ If there are two _**entry points**_ with a successful _**condition**_ check, the
 ***
 
 4. The dialogue consists of _**phrases**_ and _**transitions**_. Each _**phrase**_ is a dialogue screen the player will see. The text is what NPC is saying on this screen. _**Transitions**_ are the pipes leading to another screens with a help of _**flow links**_. The flow always goes from left to right (with one exception which will be covered next). _**Transitions**_ are basically answers to NPC's _**phrases**_. The _**transition**_ could be _**conditional**_, just like an _**entry point**_, so it will be visible only if _**condition**_ is true. The _**transition**_ could be linked to zero, one or multiple _**actions**_. Each _**action**_ does some mutation in a game world, and then the player goes to a next _**phrase**_. The order of _**actions**_ aren't guaranteed so you shouldn't make any sequential _**actions**_ in one _**transition**_. If you need such a behaviour, it's better to implement a new _**action**_ node for this with this exact behaviour you needed
-![изображение](https://github.com/madwareru/rl23/assets/29083023/f887a6c8-5006-43d0-a45d-ddb67263a0da)
+![изображение](https://github.com/madwareru/rl23/assets/29083023/79c27d25-e180-475d-8981-4ed170f9831c)
+
 
 
 
