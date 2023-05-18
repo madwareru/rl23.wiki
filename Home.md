@@ -6,4 +6,4 @@ Here we are collecting various development docs on the game, as well as some inf
 
 Currently, we have info on these topics:
 * [Map editor](https://github.com/madwareru/rl23/wiki/Map-editor/)
-* Dialogue graph editor
+* [Dialogue graph editor](https://github.com/madwareru/rl23/wiki/Dialogue-graph-editor)
